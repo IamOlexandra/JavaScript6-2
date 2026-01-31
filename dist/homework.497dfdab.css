@@ -1,0 +1,34 @@
+:root {
+  --background: #fff;
+  --main: #000;
+  --accent: #0012b8;
+  --accent-hover: #000771;
+  --input: #ebf1fe;
+  --input-hover: #e4ecfe;
+  --popup-overlay: #00000080;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+h1, p, label, button, input {
+  color: var(--main);
+  font-family: Jost, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 15px;
+}
+/*# sourceMappingURL=homework.497dfdab.css.map */

@@ -1,0 +1,26 @@
+25
+52C:\Users\Alex\Desktop\Front-end\Js2\6.2\homework\src134143203701509069 1
+61C:\Users\Alex\Desktop\Front-end\Js2\6.2\homework\node_modules134142647352598769 1
+80C:\Users\Alex\Desktop\Front-end\Js2\6.2\homework\node_modules\.package-lock.json134142647352598769 0
+66C:\Users\Alex\Desktop\Front-end\Js2\6.2\homework\package-lock.json134142647352578729 0
+61C:\Users\Alex\Desktop\Front-end\Js2\6.2\homework\package.json134142762369513920 0
+63C:\Users\Alex\Desktop\Front-end\Js2\6.2\homework\src\index.html134143303431248969 0
+55C:\Users\Alex\Desktop\Front-end\Js2\6.2\homework\src\js134143299073287684 1
+76C:\Users\Alex\Desktop\Front-end\Js2\6.2\homework\node_modules\parsel\json.js134142647352380040 0
+62C:\Users\Alex\Desktop\Front-end\Js2\6.2\homework\src\reset.css134143278527081273 0
+60C:\Users\Alex\Desktop\Front-end\Js2\6.2\homework\src\main.js134143348927451214 0
+62C:\Users\Alex\Desktop\Front-end\Js2\6.2\homework\src\style.css134143298413463133 0
+70C:\Users\Alex\Desktop\Front-end\Js2\6.2\homework\src\js\close_popup.js134143301206138254 0
+63C:\Users\Alex\Desktop\Front-end\Js2\6.2\homework\src\js\data.js134142749845252728 0
+70C:\Users\Alex\Desktop\Front-end\Js2\6.2\homework\src\js\error_class.js134143302062573752 0
+70C:\Users\Alex\Desktop\Front-end\Js2\6.2\homework\src\js\error_wrong.js134143302236478377 0
+72C:\Users\Alex\Desktop\Front-end\Js2\6.2\homework\src\js\verify_person.js134143167044059570 0
+83C:\Users\Alex\Desktop\Front-end\Js2\6.2\homework\node_modules\parsel\expand_args.js134142647352360052 0
+67C:\Users\Alex\Desktop\Front-end\Js2\6.2\homework\src\js\wellcome.js134143302268413608 0
+68C:\Users\Alex\Desktop\Front-end\Js2\6.2\homework\node_modules\parsel134142647352447685 1
+78C:\Users\Alex\Desktop\Front-end\Js2\6.2\homework\node_modules\parsel\config.js134142647352329324 0
+81C:\Users\Alex\Desktop\Front-end\Js2\6.2\homework\node_modules\parsel\package.json134142647352249441 0
+78C:\Users\Alex\Desktop\Front-end\Js2\6.2\homework\node_modules\parsel\parsel.js134142647352427640 0
+78C:\Users\Alex\Desktop\Front-end\Js2\6.2\homework\node_modules\parsel\README.md134142647352291512 0
+73C:\Users\Alex\Desktop\Front-end\Js2\6.2\homework\node_modules\parsel\test134142647352447685 1
+88C:\Users\Alex\Desktop\Front-end\Js2\6.2\homework\node_modules\parsel\test\parsel_test.js134142647352470285 0
