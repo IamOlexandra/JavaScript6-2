@@ -7,9 +7,10 @@
   "type": "commonjs",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "http-server src/ -p 3000"
+    "start": "npx parcel src/index.html",
+    "build": "parcel build src/index.html --public-url ./"
   },
   "devDependencies": {
-    "parsel": "^0.3.0"
+    "parcel": "^2.16.3"
   }
 }
